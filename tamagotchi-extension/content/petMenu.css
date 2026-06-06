@@ -1,0 +1,33 @@
+/* content/petMenu.css */
+
+#tama-menu {
+  position: fixed !important;
+  background: #111827 !important;
+  border: 1px solid #374151 !important;
+  border-radius: 10px !important;
+  padding: 6px !important;
+  z-index: 2147483645 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 4px !important;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.5) !important;
+  font-family: system-ui, sans-serif !important;
+  min-width: 120px !important;
+}
+
+#tama-menu button {
+  all: unset !important;
+  display: block !important;
+  width: 100% !important;
+  padding: 6px 12px !important;
+  border-radius: 6px !important;
+  font-size: 13px !important;
+  color: #e5e7eb !important;
+  cursor: pointer !important;
+  box-sizing: border-box !important;
+  transition: background 0.15s !important;
+}
+
+#tama-menu button:hover {
+  background: #1f2937 !important;
+}

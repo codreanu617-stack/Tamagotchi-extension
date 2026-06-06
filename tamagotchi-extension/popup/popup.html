@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <title>Tamagotchi</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="app">
+
+    <div id="hero">
+      <div id="avatar">🐶</div>
+      <div id="hero-info">
+        <div id="name-wrap">
+          <span id="name">Tamagotchi</span>
+          <button id="edit-name">✏️</button>
+        </div>
+        <input id="name-input" type="text" maxlength="16" placeholder="Enter name...">
+        <div id="mood-text">I feel okay.</div>
+      </div>
+      <div id="age">Day 0</div>
+    </div>
+
+    <div id="level-section">
+      <div id="level-header">
+        <span id="level-label">Level <span id="level-num">1</span></span>
+        <span id="xp-label"><span id="xp-cur">0</span> / <span id="xp-next">100</span> XP</span>
+      </div>
+      <div id="xp-track">
+        <div id="xp-fill"></div>
+      </div>
+    </div>
+
+    <div id="stats">
+      <div class="stat-row">
+        <span class="stat-label">Hunger</span>
+        <div class="bar-track"><div class="bar-fill" id="b-hunger"></div></div>
+        <span class="stat-val" id="v-hunger">-</span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-label">Happiness</span>
+        <div class="bar-track"><div class="bar-fill" id="b-happy"></div></div>
+        <span class="stat-val" id="v-happy">-</span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-label">Energy</span>
+        <div class="bar-track"><div class="bar-fill" id="b-energy"></div></div>
+        <span class="stat-val" id="v-energy">-</span>
+      </div>
+    </div>
+
+    <div id="actions">
+      <button id="btn-feed"><span class="btn-icon">🍖</span><span>Feed</span></button>
+      <button id="btn-pet"><span class="btn-icon">🤗</span><span>Pet</span></button>
+      <button id="btn-sleep"><span class="btn-icon">💤</span><span>Sleep</span></button>
+    </div>
+
+    <div id="site-toggle">
+      <span class="theme-label">Hide on this site</span>
+      <label id="toggle-switch">
+        <input type="checkbox" id="site-hide-cb">
+        <span id="toggle-track"><span id="toggle-thumb"></span></span>
+      </label>
+    </div>
+
+    <div id="sound-toggle">
+      <span class="theme-label">Ball sound</span>
+      <label id="sound-switch">
+        <input type="checkbox" id="sound-cb" checked>
+        <span id="sound-track"><span id="sound-thumb"></span></span>
+      </label>
+    </div>
+
+    <div id="themes">
+      <span class="theme-label">Theme</span>
+      <div id="theme-dots">
+        <div class="dot active" data-theme="dark"   style="background:#161b22"></div>
+        <div class="dot"        data-theme="black"  style="background:#000000"></div>
+        <div class="dot"        data-theme="navy"   style="background:#111827"></div>
+        <div class="dot"        data-theme="purple" style="background:#1a1030"></div>
+        <div class="dot"        data-theme="forest" style="background:#0f2a18"></div>
+        <div class="dot"        data-theme="wine"   style="background:#2a1018"></div>
+      </div>
+    </div>
+
+    <button id="btn-play">🎾 Play Ball</button>
+    <button id="btn-reset">↺ Reset</button>
+
+    <div id="levelup-toast">⭐ Level Up!</div>
+
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
